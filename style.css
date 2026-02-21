@@ -1,0 +1,127 @@
+.d-flex a {
+  color: black;
+  text-decoration: none;
+}
+.content2 img {
+  width: 509px;
+  height: 371px;
+  margin-top: 72px;
+  margin-left: -50px;
+}
+.content1 h3 {
+  margin-top: 131px;
+  font-family: poppins;
+  font-weight: bold;
+  font-size: 24px;
+}
+.content1 {
+  padding-left: 80px;
+  padding-right: 20px;
+}
+.navbar-brand {
+  font-family: viga;
+  letter-spacing: 1px;
+  font-size: 24px;
+}
+.nav-link {
+  font-family: poppins;
+}
+.content1 p.p1 {
+  font-family: poppins;
+  font-size: 24px;
+  font-weight: normal;
+}
+.content1 p.p2 {
+  font-family: poppins;
+  font-size: 18px;
+  font-weight: normal;
+}
+.best-food h3 {
+  margin-bottom: 46px;
+  font-family: poppins;
+  font-size: 24px;
+  margin-left: 110px;
+}
+span {
+  font-family: poppins;
+  font-size: 24px;
+  font-weight: bold;
+}
+footer {
+  margin-top: 35px;
+}
+footer p {
+  font-family: poppins;
+  font-size: 20px;
+  font-weight: bold;
+}
+.card {
+  border: none !important;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+.card:hover {
+  transform: translateY(-10px); /* Efek melayang saat kursor di atasnya */
+}
+.card,
+.card-img-top {
+  border-radius: 20px !important;
+}
+.bi-cart-dash-fill {
+  font-size: 27px;
+}
+.ps-custom {
+  padding-left: 61px !important;
+}
+.pe-custom {
+  padding-right: 120px !important;
+}
+.kartu-tengah2 {
+  margin-left: 67px;
+}
+.kartu-tengah3 {
+  margin-left: 67px;
+}
+.btn-pesan {
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+.btn-pesan:hover {
+  background-color: #42b983;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+/* Membuat pembungkus icon menjadi patokan posisi */
+.icon-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* Mengatur tampilan dan posisi badge */
+.badge-notify {
+    position: absolute;
+    top: -8px;    /* Geser ke atas */
+    right: -10px; /* Geser ke kanan */
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%; /* Membuat bentuk lingkaran */
+    line-height: 1;
+}
+
+/* Opsional: Style tambahan untuk link keranjang agar terlihat rapi */
+.cart-container {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+}
